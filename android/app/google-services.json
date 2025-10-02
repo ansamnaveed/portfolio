@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "992984525039",
+    "project_id": "portfolio-55caa",
+    "storage_bucket": "portfolio-55caa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:992984525039:android:9591745a6a8f599c35531a",
+        "android_client_info": {
+          "package_name": "com.portfolio.ansam"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "992984525039-7357m83tlhgr2qbhdhhi8d5fke48br11.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.portfolio.ansam",
+            "certificate_hash": "761d964d1e079b191709aba6531e4110cddc7bad"
+          }
+        },
+        {
+          "client_id": "992984525039-fdmfspuekt9vvlr13msrgrok35punm6k.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCUwhyswGMSbWu5_Mh41eWejoT4WCptPQw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "992984525039-fdmfspuekt9vvlr13msrgrok35punm6k.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
